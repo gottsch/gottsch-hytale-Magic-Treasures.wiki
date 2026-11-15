@@ -1,6 +1,6 @@
-<!-- TITLE IMAGE: upload to images/, then:
-<p align="center"><img src="images/magictreasures-title.png" alt="Magic Treasures" width="500"></p>
--->
+<p align="center"><img src="images/magictreasures-title.png" alt="Magic Treasures" width="700"></p>
+
+<img src="images/magictreasures-logo.png" alt="" width="160" align="right">
 
 Magic Treasures adds magic jewelry, gems and spells to Hytale. Find or craft rings, necklaces and bracers, cut gems and set them, imbue spells from scrolls, and wear up to four pieces at once. Worn jewelry casts its spells for you when they're useful, from its own charge.
 
