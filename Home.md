@@ -32,6 +32,6 @@ This wiki covers Magic Treasures 1.0.0 for Hytale server 0.7.7. Every number her
 ## Links
 
 - [CurseForge](https://www.curseforge.com/hytale/mods/magic-treasures)
-- [Source code](https://github.com/gottsch/gottsch-hytale-MagicTreasures)
-- [Report a bug](https://github.com/gottsch/gottsch-hytale-MagicTreasures/issues)
+- [Source code](https://github.com/gottsch/gottsch-hytale-Magic-Treasures)
+- [Report a bug](https://github.com/gottsch/gottsch-hytale-Magic-Treasures/issues)
 - [Discord](https://discord.gg/CpWXamx)

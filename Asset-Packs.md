@@ -1,6 +1,6 @@
 # Asset Packs
 
-Magic Treasures' metals, styles, gems, spells, jewelry and loot are all data, loaded as Hytale assets. An asset pack can change them or add its own. The built-in files are in the mod's jar (and the [source](https://github.com/gottsch/gottsch-hytale-MagicTreasures)) under `Server/MagicTreasures/`.
+Magic Treasures' metals, styles, gems, spells, jewelry and loot are all data, loaded as Hytale assets. An asset pack can change them or add its own. The built-in files are in the mod's jar (and the [source](https://github.com/gottsch/gottsch-hytale-Magic-Treasures)) under `Server/MagicTreasures/`.
 
 ## Folders
 
