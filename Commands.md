@@ -22,4 +22,4 @@ Scrolls, cut gems and recipe pages are ordinary items, so operators can also han
 - Scrolls: `MT_Scroll_<Spell>`, for example `MT_Scroll_Greater_Healing`.
 - Cut gems: `MT_Gem_<Gem>_<Cut>`, for example `MT_Gem_Ruby_Perfect`.
 - Recipe pages: `MT_Recipe_Ring`, `MT_Recipe_Necklace`, `MT_Recipe_Bracer`.
-- The Treasures Case: `MT_Jewelry_Case`. The Gem Cutter's Kit: `MT_Gem_Cutters_Kit`.
+- The Treasures Case: `MT_Treasures_Case`. The Gem Cutter's Kit: `MT_Gem_Cutters_Kit`.
