@@ -31,6 +31,8 @@ Worn jewelry shows on your character, and a small panel on screen lists each wor
 
 Spell scrolls come from chests and monsters. Hold a scroll, right-click, and pick the piece to imbue. The piece must have no spell yet, and its spell level must be at least the spell's level.
 
+<p align="center"><img src="images/mt-imbue-spell.png" alt="Imbuing a ring with Drain from a held scroll" width="660"></p>
+
 A copper ring takes spells up to level 4, so **Lesser Healing** (level 1) is a good first spell. Wear the ring, get hurt, and it heals you every 10 seconds until you're full.
 
 ## 5. Keep it going
