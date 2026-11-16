@@ -2,6 +2,8 @@
 
 Every spell, with its base numbers. A piece's metal and gem change them (see [Jewelry Stats](Jewelry-Stats)), and a piece's tooltip shows the real numbers it casts with: the total, then its base and what the metal and gem add.
 
+<p align="center"><img src="images/mt-treasure-case-gold-ring-rune.png" alt="A Gold Ruby Ring's tooltip: its Drain spell, Fireball rune and Fire resistance" width="500"></p>
+
 - **Level:** the piece's spell level must be at least this to take the scroll.
 - **Cost:** charge taken from the piece each cast. Each cast also uses one of the piece's uses.
 - **Cooldown:** seconds before the same piece can cast it again.
