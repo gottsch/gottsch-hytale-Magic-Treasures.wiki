@@ -4,7 +4,7 @@
 
 Magic Treasures adds magic jewelry, gems and spells to Hytale. Find or craft rings, necklaces and bracers, cut gems and set them, imbue spells from scrolls, and wear up to four pieces at once. Worn jewelry casts its spells for you when they're useful, from its own charge.
 
-This wiki covers Magic Treasures 1.1.0 for Hytale server 0.7.7. Every number here comes from the mod's own data.
+This wiki covers Magic Treasures 1.0.1 for Hytale server 0.7.7. Every number here comes from the mod's own data.
 
 *Looking for the Minecraft version? Its wiki is [here](https://github.com/gottsch/gottsch-minecraft-Magic-Treasures/wiki).*
 
