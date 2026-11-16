@@ -1,6 +1,8 @@
 # Working on Jewelry
 
-Everything you do to a piece of jewelry works the same way: hold the item, right-click, and choose the piece. The page lists the jewelry you carry and says what will happen to each piece, or why it can't. The item is used up.
+Everything you do to a piece of jewelry works the same way: hold the piece, right-click, and choose what to use on it. The page lists everything you carry that works on that piece, says what each would do, or why it can't, and the item you pick is used up.
+
+Spell scrolls and cut gems also work the other way round: hold the scroll or gem, right-click, and choose the piece. Runes, crystals and repair jewelry work only from the held piece.
 
 | Item | What it does |
 |---|---|

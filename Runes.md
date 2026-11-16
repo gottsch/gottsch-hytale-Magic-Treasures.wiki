@@ -4,7 +4,7 @@ Hytale's core runes are cast from your ability slots. A piece of jewelry with th
 
 ## Socketing
 
-Hold the rune, right-click, and choose the piece (see [Working on Jewelry](Working-on-Jewelry)). The rune is used up.
+Hold the piece of jewelry, right-click, and choose the rune (see [Working on Jewelry](Working-on-Jewelry)). The rune is used up.
 
 - A plain piece has 1 socket, a Great piece 2.
 - A piece can't hold the same rune twice.
