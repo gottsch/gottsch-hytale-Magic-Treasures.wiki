@@ -10,6 +10,8 @@ Jewelry casts only while it's worn, and it's worn from a **Treasures Case**:
 
 The case works from anywhere in your inventory. Hold it and right-click to open it, then put pieces on and take them off.
 
+<p align="center"><img src="images/mt-treasure-case-gold-ring.png" alt="The Treasures Case page, with a worn Gold Ruby Ring's tooltip" width="800"></p>
+
 Crafted at a Workbench (Tinkering) from 2 Light Leather, 1 Leather Strap and 1 Iron Bar.
 
 Worn pieces show on your character: rings on your fingers, the necklace over your shoulders, the bracer on your wrist.
