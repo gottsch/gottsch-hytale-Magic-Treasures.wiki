@@ -1,6 +1,6 @@
 # Named Jewelry
 
-Named pieces are one of a kind: their own look, their own lore, and rules ordinary jewelry doesn't follow. Version 1.0.0 has one.
+Named pieces are one of a kind: their own look, their own lore, and rules ordinary jewelry doesn't follow. Version 1.1.0 has one.
 
 ## Vampire Lich's Ring
 
