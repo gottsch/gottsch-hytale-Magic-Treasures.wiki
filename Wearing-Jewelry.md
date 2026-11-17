@@ -20,6 +20,8 @@ Worn pieces show on your character: rings on your fingers, the necklace over you
 
 While you wear jewelry, a small panel lists each worn piece with its charge and, for each spell, the seconds until it's ready again.
 
+<p align="center"><img src="images/mt-hud.png" alt="The worn-jewelry panel: each worn piece's charge and spells" width="430"></p>
+
 `/mt worn` prints the same in chat: each piece's charge, uses, spells and runes, then the totals of your worn element powers (see [Element Powers](Element-Powers)).
 
 ## Charge

@@ -12,6 +12,8 @@ Craft one at a Workbench, in the Tools category:
 
 Hold the kit and right-click. The page lists the raw gems you carry, with your chances for each. Pick one to cut it. Each cut uses up one raw gem.
 
+<p align="center"><img src="images/mt-gem-cutter.png" alt="The gem cutting page: the raw gems you carry and your odds" width="660"></p>
+
 `/mt cutting` shows your gem cutting level and experience.
 
 ## Cuts
