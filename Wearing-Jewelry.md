@@ -16,6 +16,8 @@ Crafted at a Workbench (Tinkering) from 2 Light Leather, 1 Leather Strap and 1 I
 
 Worn pieces show on your character: rings on your fingers, the necklace over your shoulders, the bracer on your wrist.
 
+<p align="center"><img src="images/mt-player.png" alt="A player wearing a necklace, a bracer and a ring" width="490"></p>
+
 ## The worn-jewelry panel
 
 While you wear jewelry, a small panel lists each worn piece with its charge and, for each spell, the seconds until it's ready again.
