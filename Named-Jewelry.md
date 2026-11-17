@@ -4,7 +4,7 @@ Named pieces are one of a kind: their own look, their own lore, and rules ordina
 
 ## Vampire Lich's Ring
 
-<!-- IMAGE: the ring's icon or a render -->
+<p align="center"><img src="images/mt-treasure-case-vampire-lich-ring.png" alt="The Vampire Lich's Ring worn in the Treasures Case, with its tooltip" width="500"></p>
 
 *Taken from the hand of a lich who would not stay dead. It feeds on what you strike and asks nothing in return, until you fall.*
 
